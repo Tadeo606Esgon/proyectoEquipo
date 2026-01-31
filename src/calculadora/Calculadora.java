@@ -13,11 +13,11 @@ public class Calculadora {
         System.out.println("ingresa el segundo número:");     
         int b =sc.nextInt();
         
-       /* Suma suma = new Suma( );
+//        Suma suma = new Suma( );
         Resta resta = new Resta( );
         
-        System.out.println("la suma es"+suma.calculadora(a,b));
-        System.out.println("la resta es"+resta.calculadora(a,b));*/
+//        System.out.println("la suma es"+suma.calculadora(a,b));
+        System.out.println("la resta es"+resta.calculadora(a,b));
 
         
     }
